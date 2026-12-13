@@ -30,7 +30,7 @@ PLE builds trust this key out of the box.
 | net.ple.pinterest | 0.1.6 | Pinterest |
 | net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
 | net.ple.whatsapp | 0.1.56 | WhatsApp 2.11 |
-| net.ple.youtube-gdata | 0.2.2 | YouTube 4.x–5.x (GData) and 10.x–12.x (InnerTube) |
+| net.ple.youtube-gdata | 0.2.3 | YouTube 4.x–5.x (GData) and 10.x–12.x (InnerTube) |
 
 ## Layout
 
