@@ -1,0 +1,38 @@
+# PLE Official
+
+Official tweak repository for [PROJECT:Legacy](https://github.com/Basket5125) (PLE), the tweak manager that
+brings old Android apps (2.3–5.1) back to life.
+
+## Add it to PLE
+
+In the PLE manager open **Browse → Add repository** and enter:
+
+```
+https://raw.githubusercontent.com/Basket5125/ple-official/main
+```
+
+Every package and the index are signed with the PLE Official key:
+
+- key id: `4ad5b32ce9f9569d`
+- public key: [`ple-official.pub`](ple-official.pub)
+
+PLE builds trust this key out of the box.
+
+## Tweaks
+
+| Tweak | Version | Revives |
+|---|---|---|
+| net.ple.accuweather | 0.2.4 | AccuWeather app and Samsung weather widget |
+| net.ple.allegro | 0.2.2 | Allegro |
+| net.ple.genie-news | 0.1.2 | Google News & Weather |
+| net.ple.gmaps | 0.1.5 | Google Maps 7.x (kill switch bypass) |
+| net.ple.instagram | 0.1.2 | Instagram 6.x |
+| net.ple.pinterest | 0.1.6 | Pinterest |
+| net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
+| net.ple.whatsapp | 0.1.56 | WhatsApp 2.11 |
+| net.ple.youtube-gdata | 0.2.1 | YouTube 4.x–5.x (GData) and 10.x–12.x (InnerTube) |
+
+## Layout
+
+`index.json` + `index.json.sig` (signed index), `packages/` (the `.ple` files), `icons/`. Maintained with
+`ple repo add` / `ple repo remove`; never edit `index.json` by hand (the signature would break).
