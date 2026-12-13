@@ -36,3 +36,5 @@ PLE builds trust this key out of the box.
 
 `index.json` + `index.json.sig` (signed index), `packages/` (the `.ple` files), `icons/`. Maintained with
 `ple repo add` / `ple repo remove`; never edit `index.json` by hand (the signature would break).
+
+Per-tweak documentation: [docs/](docs/README.md).
