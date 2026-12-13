@@ -1,5 +1,7 @@
 # Allegro Revival — `pl.allegro` / `net.ple.allegro` 0.2.2
 
+**Root:** not required (works in no-root VPN mode)
+
 Revives **Allegro 4.0.1 (2015)** for browsing. Its server `api.natelefon.pl` is gone; the tweak answers the app
 itself: categories, search (paging, sorting) and offers. Pictures come from `a.allegroimg.com` through PLE.
 

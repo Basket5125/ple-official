@@ -1,5 +1,7 @@
 # Pinterest Revival — `net.ple.pinterest` 0.1.6
 
+**Root:** not required (works in no-root VPN mode)
+
 Revives **Pinterest 3.x (2014)**. Every `/v3/` call goes to Pinterest's own `api.pinterest.com` with the request
 signature today's app adds. The update check is answered "no update".
 

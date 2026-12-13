@@ -1,5 +1,7 @@
 # AccuWeather Revival — `net.ple.accuweather` 0.2.4
 
+**Root:** not required (works in no-root VPN mode)
+
 Revives the old **AccuWeather app (3.0.x)** and the **Samsung TouchWiz AccuWeather widget**
 (`com.sec.android.daemonapp`, `com.sec.android.widgetapp.ap.hero.accuweather`) with free data.
 

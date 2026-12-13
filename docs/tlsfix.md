@@ -1,5 +1,7 @@
 # TLSFix — `net.ple.tlsfix` 0.2.1
 
+**Root:** **required** (root mode only)
+
 Modern HTTPS for the apps **you select**. Their HTTPS connections go through PLE, which opens a fresh TLS 1.2/1.3
 connection to the real server and checks its certificate strictly against an up-to-date root CA set. Sites that
 refuse TLS 1.0, and certificates from newer root CAs, work again. A bad certificate is never let through.

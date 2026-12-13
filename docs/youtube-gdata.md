@@ -1,5 +1,7 @@
 # YouTube (GData) Revival — `net.ple.youtube-gdata` 0.2.1
 
+**Root:** not required (works in no-root VPN mode)
+
 Revives old **YouTube** apps with data from today's YouTube:
 
 - **2.x–5.x** (GData v2 API: `gdata.youtube.com`, or `gdatav2.truehosting.net` in re-hosted builds): popular

@@ -1,5 +1,7 @@
 # Google Maps Kill Switch Bypass — `net.ple.gmaps` 0.1.5
 
+**Root:** not required (works in no-root VPN mode)
+
 Lets **Google Maps 7.x** start again. Google answers these versions' client-parameters request with a kill-switch
 page (`KillSwitchFragment`) that covers the app.
 

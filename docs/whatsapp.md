@@ -1,5 +1,7 @@
 # WhatsApp 2.11 Revival — `net.ple.whatsapp` 0.1.56
 
+**Root:** **required** (root mode only)
+
 Revives the original **WhatsApp 2.11.234 (2014)** (version code 48446 only), Android 2.3–4.4.
 
 ## How

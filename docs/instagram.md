@@ -1,5 +1,7 @@
 # Instagram Revival — `net.ple.instagram` 0.1.2
 
+**Root:** not required (works in no-root VPN mode)
+
 Revives **Instagram 6.11.1 (2014)**. Calls go to Instagram's own `i.instagram.com` with today's headers and a
 token instead of cookies.
 
