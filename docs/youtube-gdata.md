@@ -1,4 +1,4 @@
-# YouTube (GData) Revival — `net.ple.youtube-gdata` 0.2.1
+# YouTube (GData) Revival — `net.ple.youtube-gdata` 0.2.2
 
 **Root:** not required (works in no-root VPN mode)
 
