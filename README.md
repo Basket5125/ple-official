@@ -1,6 +1,6 @@
 # PLE Official
 
-Official tweak repository for [PROJECT:Legacy](https://github.com/Basket5125) (PLE), the tweak manager that
+Official tweak repository for [PROJECT:Legacy](https://github.com/Basket5125/ProjectLegacy) (PLE), the tweak manager that
 brings old Android apps (2.3–5.1) back to life.
 
 ## Add it to PLE
