@@ -7,6 +7,7 @@ One page per tweak: what it revives, what you need, settings, limits.
 | AccuWeather Revival | [accuweather.md](accuweather.md) | no |
 | Allegro Revival | [allegro.md](allegro.md) | no |
 | Google News & Weather (Genie) Revival | [genie-news.md](genie-news.md) | no |
+| Google Now Revival | [google-now.md](google-now.md) | optional |
 | Google Maps Kill Switch Bypass | [gmaps.md](gmaps.md) | no |
 | Instagram Revival | [instagram.md](instagram.md) | no |
 | Pinterest Revival | [pinterest.md](pinterest.md) | no |

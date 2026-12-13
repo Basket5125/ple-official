@@ -25,6 +25,7 @@ PLE builds trust this key out of the box.
 | net.ple.accuweather | 0.2.4 | AccuWeather app and Samsung weather widget |
 | net.ple.allegro | 0.2.2 | Allegro |
 | net.ple.genie-news | 0.1.2 | Google News & Weather |
+| net.ple.google-now | 0.1.0 | Google Now cards in the Google Search app 3.x |
 | net.ple.gmaps | 0.1.5 | Google Maps 7.x (kill switch bypass) |
 | net.ple.instagram | 0.1.2 | Instagram 6.x |
 | net.ple.pinterest | 0.1.6 | Pinterest |
