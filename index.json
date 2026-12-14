@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "name": "PLE Official",
   "description": "Official PROJECT:Legacy tweaks: revivals of old Android apps.",
-  "generated": "2026-12-13T20:33:20Z",
+  "generated": "2026-12-14T15:56:24Z",
   "packages": [
     {
       "manifest": {"formatVersion":1,"id":"net.ple.accuweather","name":"AccuWeather Revival (app + Samsung weather widget)","version":"0.2.4","author":{"name":"PLE"},"description":"Brings the old AccuWeather app (3.0.x) and the Samsung TouchWiz AccuWeather weather widget (WeatherWidgetDaemon) back with free Open-Meteo data: current conditions, hourly and 15-day forecast, and city search. The app's retired weather-data.asp feed and its Locations API are answered by PLE; the place name for the phone's position comes from BigDataCloud's free reverse geocoding. The retired video (Brightcove) and news feeds are answered empty, so their failure no longer stops the weather update. The radar map is rebuilt from free sources: a CARTO base map with RainViewer radar frames (no satellite layer).","sdkVersion":1,"android":{"minSdk":9},"targets":[{"package":"com.accuweather.android"},{"package":"com.sec.android.daemonapp"},{"package":"com.sec.android.widgetapp.ap.hero.accuweather"}],"intercept":[{"host":"accuwxandroidv3.accu-weather.com","schemes":["http"],"paths":["/widget/accuwxandroidv3/weather-data.asp"],"mode":"handle"},{"host":"api.accuweather.com","schemes":["http"],"paths":["/locations/v1/"],"mode":"handle"},{"host":"api.brightcove.com","schemes":["http"],"paths":["/services/library"],"mode":"handle"},{"host":"rss.accuweather.com","schemes":["http"],"paths":["/adc2010/rss/news/newsstory.xml"],"mode":"handle"},{"host":"vortex.accuweather.com","schemes":["http"],"paths":["/widget/googlemaps/androidv3/maps_v3.asp","/tiles/client/","/ple/"],"mode":"handle"},{"host":"samsungmobile.accu-weather.com","schemes":["http"],"paths":["/widget/samsungmobile/"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.accuweather.AccuWeatherTweak","requires":["ca_trust"]},
@@ -64,6 +64,14 @@
       "size": 2691,
       "sha256": "9bc309ab1a6aca926a4db5b56781c5404529fd348acc2494473270b5d582b999",
       "icon": "icons/net.ple.tlsfix-0.2.1.png",
+      "iconSha256": "cd53a3f6727446e081295d2dc3f0319f29767a2257b64640f1142cb41e431485"
+    },
+    {
+      "manifest": {"formatVersion":1,"id":"net.ple.tunein","name":"TuneIn Radio: HTTPS stations","version":"0.1.1","author":{"name":"PLE"},"description":"Old TuneIn Radio (11.x) still lists stations, but most of them now stream over HTTPS with TLS 1.2, which the app's player cannot open, so playback fails. PLE rewrites the HTTPS stream links in TuneIn's station answers to a local relay that opens the real stream with modern TLS and passes the audio through. Station logos, now linked over HTTPS, are loaded from the same CDN over plain HTTP. No root needed.","sdkVersion":1,"android":{"minSdk":9},"targets":[{"package":"tunein.player"}],"intercept":[{"host":"opml.radiotime.com","schemes":["http"],"paths":["/Tune.ashx","/Describe.ashx","/Browse.ashx","/Search.ashx","/Recommend.ashx","/ple/stream"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.tunein.TuneInTweak","requires":[],"settings":[]},
+      "url": "packages/net.ple.tunein-0.1.1.ple",
+      "size": 6102,
+      "sha256": "75e2a97dc1f77e20c6b86df327eb1b9747d83d475d170201f47232f617e35025",
+      "icon": "icons/net.ple.tunein-0.1.1.png",
       "iconSha256": "cd53a3f6727446e081295d2dc3f0319f29767a2257b64640f1142cb41e431485"
     },
     {

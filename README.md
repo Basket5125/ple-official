@@ -30,6 +30,7 @@ PLE builds trust this key out of the box.
 | net.ple.instagram | 0.1.2 | Instagram 6.x |
 | net.ple.pinterest | 0.1.6 | Pinterest |
 | net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
+| net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
 | net.ple.whatsapp | 0.1.56 | WhatsApp 2.11 |
 | net.ple.youtube-gdata | 0.2.3 | YouTube 4.x–5.x (GData) and 10.x–12.x (InnerTube) |
 
