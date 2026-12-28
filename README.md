@@ -27,7 +27,7 @@ PLE builds trust this key out of the box.
 | net.ple.genie-news | 0.1.2 | Google News & Weather |
 | net.ple.google-now | 0.2.0 | Google Now cards in the Google Search app 3.x |
 | net.ple.gmaps | 0.1.5 | Google Maps 7.x (kill switch bypass) |
-| net.ple.instagram | 0.2.0 | Instagram 6.x |
+| net.ple.instagram | 0.6.0 | Instagram 6.x, 7.5 |
 | net.ple.musically | 0.4.0 | musical.ly 1.1.2 (with TikTok videos) |
 | net.ple.pinterest | 0.1.6 | Pinterest |
 | net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
