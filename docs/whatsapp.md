@@ -1,4 +1,4 @@
-# WhatsApp Revival — `net.ple.whatsapp` 0.2.0
+# WhatsApp Revival — `net.ple.whatsapp` 0.2.1
 
 **Root:** **required** (root mode only)
 
@@ -19,10 +19,12 @@ answers the old app on `e1`–`e16.whatsapp.net` locally.
 - Stickers, shown as pictures.
 - Mentions, shown as names. To mention someone, type `@` and their contact name or phone number.
 - One to one voice calls, in 2.12.146 only.
+- Call log in 2.12.146, with incoming calls that were missed or answered on another device.
 
 ## Requirements and limits
 - **Root mode only** (`root`, `iptables_redirect`), ARMv7 phones.
 - Your main phone stays the primary device.
 - Video calls and group calls are not supported. WhatsApp 2.11.234 has no calls.
+- Calls made from your main phone do not appear in the call log. A call answered there shows a length of 1 second.
 - The ringing tone also plays when the other phone is off or offline.
 - From older history only the newest stickers become pictures. The rest stay as `[Sticker]`.
