@@ -10,12 +10,13 @@ One page per tweak: what it revives, what you need, settings, limits.
 | Google Now Revival | [google-now.md](google-now.md) | optional |
 | Google Maps Kill Switch Bypass | [gmaps.md](gmaps.md) | no |
 | Instagram Revival | [instagram.md](instagram.md) | no |
+| musical.ly Revival | [musically.md](musically.md) | no |
 | Pinterest Revival | [pinterest.md](pinterest.md) | no |
 | TLSFix | [tlsfix.md](tlsfix.md) | yes |
 | TuneIn Radio: HTTPS stations | [tunein.md](tunein.md) | no |
 | WhatsApp 2.11 Revival | [whatsapp.md](whatsapp.md) | yes |
 | YouTube (GData) Revival | [youtube-gdata.md](youtube-gdata.md) | no |
 
-**Common to all:** every tweak except WhatsApp and TuneIn needs the PLE CA trusted (`ca_trust`), which the PLE setup
+**Common to all:** every tweak except WhatsApp, TuneIn and musical.ly needs the PLE CA trusted (`ca_trust`), which the PLE setup
 wizard does for you. Install the tweak, then turn it on in the PLE tweak list. Settings are under the tweak's
 details screen.
