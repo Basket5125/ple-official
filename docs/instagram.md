@@ -1,4 +1,4 @@
-# Instagram Revival — `net.ple.instagram` 0.1.2
+# Instagram Revival — `net.ple.instagram` 0.2.0
 
 **Root:** not required (works in no-root VPN mode)
 
@@ -18,6 +18,12 @@ user name and **any** password.
 |---|---|---|
 | `session_cookie` | — | Browser `sessionid` cookie (secret) |
 | `videos_as_photos` | off | Show videos as photos (for phones that cannot play them) |
+
+## Fewer calls to Instagram
+Screens you open again are shown from memory: the home feed for 2 minutes, comments for 3, posts and profile grids for
+10, profile details for 30, search for 60. When Instagram asks to slow down, the tweak sends nothing for 10 minutes,
+then longer each time (up to 6 hours), and shows what it has kept. Every new page of the feed is still one call, so very
+long scrolling can still get your account limited.
 
 ## Not supported
 Direct, activity, uploads (answered with empty lists).
