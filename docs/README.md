@@ -14,7 +14,7 @@ One page per tweak: what it revives, what you need, settings, limits.
 | Pinterest Revival | [pinterest.md](pinterest.md) | no |
 | TLSFix | [tlsfix.md](tlsfix.md) | yes |
 | TuneIn Radio: HTTPS stations | [tunein.md](tunein.md) | no |
-| WhatsApp 2.11 Revival | [whatsapp.md](whatsapp.md) | yes |
+| WhatsApp Revival (2.11 and 2.12) | [whatsapp.md](whatsapp.md) | yes |
 | YouTube (GData) Revival | [youtube-gdata.md](youtube-gdata.md) | no |
 
 **Common to all:** every tweak except WhatsApp, TuneIn and musical.ly needs the PLE CA trusted (`ca_trust`), which the PLE setup

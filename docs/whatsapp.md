@@ -1,4 +1,4 @@
-# WhatsApp Revival — `net.ple.whatsapp` 0.2.1
+# WhatsApp Revival — `net.ple.whatsapp` 0.4.0
 
 **Root:** **required** (root mode only)
 
@@ -6,8 +6,9 @@ Revives the original **WhatsApp 2.11.234 (2014)** (version code 48446) and **Wha
 (version code 450522), Android 4.0–4.4.
 
 ## How
-PLE runs WhatsappLegacy's engine (packed in the tweak, unmodified) as a **linked device** of your account and
-answers the old app on `e1`–`e16.whatsapp.net` locally.
+PLE runs its own engine (packed in the tweak) as a **linked device** of your account and answers the old app on
+`e1`–`e16.whatsapp.net` locally. The engine is free software (GPL-3):
+[source](https://github.com/Basket5125/ProjectLegacy/tree/main/tweaks/whatsapp/engine).
 
 ## Setup
 1. Set `cc` (country calling code) and `phone` (your number) in the settings.
@@ -18,13 +19,22 @@ answers the old app on `e1`–`e16.whatsapp.net` locally.
 - Chats, groups, photos, voice notes, videos, history.
 - Stickers, shown as pictures.
 - Mentions, shown as names. To mention someone, type `@` and their contact name or phone number.
-- One to one voice calls, in 2.12.146 only.
-- Call log in 2.12.146, with incoming calls that were missed or answered on another device.
+
+In 2.12.146 only:
+- One to one voice and **video calls**.
+- **Blue ticks**, in both directions. Your WhatsApp privacy setting for read receipts applies.
+- **Last seen** and online, for people who share it.
+- **Message info**: when a message was delivered and read, and by whom.
+- Call log, with incoming calls that were missed or answered on another device.
+
+## Updating from 0.2.1
+The phone should stay linked. If a notification shows a new pairing code, link it again as in the setup.
 
 ## Requirements and limits
 - **Root mode only** (`root`, `iptables_redirect`), ARMv7 phones.
 - Your main phone stays the primary device.
-- Video calls and group calls are not supported. WhatsApp 2.11.234 has no calls.
+- Group calls are not supported. WhatsApp 2.11.234 has no calls; it shows delivery ticks, outside groups only.
+- Messages that arrived before the update to 0.4.0 send no read receipt when you open them.
 - Calls made from your main phone do not appear in the call log. A call answered there shows a length of 1 second.
 - The ringing tone also plays when the other phone is off or offline.
 - From older history only the newest stickers become pictures. The rest stay as `[Sticker]`.

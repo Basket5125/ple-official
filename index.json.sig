@@ -1,4 +1,4 @@
 ple-signature-v1
 algorithm: ed25519
 key-id: 4ad5b32ce9f9569d
-signature: wKQ5ORYMdeWl4FU0ypU+N3U5qVQMv9GjJB5UvPpFf8MRQNT5Wda0FJ9FX4sGq7s3UAdVDulCmCXxpQ4ddo7ECw==
+signature: ru5Oo+HOaI9hRXA8tJqytS+L0+YzGUM0fKN+8XUl6WU9ndGOd1PGzKxpqGubyxbImQCBcjIYBR5oRDjdHiqoAA==
