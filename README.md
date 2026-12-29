@@ -30,6 +30,7 @@ PLE builds trust this key out of the box.
 | net.ple.instagram | 0.6.0 | Instagram 6.x, 7.5 |
 | net.ple.musically | 0.4.0 | musical.ly 1.1.2 (with TikTok videos) |
 | net.ple.pinterest | 0.1.6 | Pinterest |
+| net.ple.spotify | 0.3.0 | Spotify 1.2.0 (2014), with music from YouTube Music |
 | net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
 | net.ple.whatsapp | 0.4.0 | WhatsApp 2.11 and 2.12 |
