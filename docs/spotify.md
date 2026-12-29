@@ -2,7 +2,7 @@
 
 **Root:** **required** (root mode only)
 
-Revives the original **Spotify 1.2.0.534 (August 2014)** (version code 1312323), Android 4.0–4.4. The music comes from
+Revives the original **Spotify 1.2.0.534 (2014)** (version code 1312323), Android 4.0–4.4. The music comes from
 **YouTube Music**.
 
 ## How
