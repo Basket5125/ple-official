@@ -34,7 +34,7 @@ PLE builds trust this key out of the box.
 | net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
 | net.ple.whatsapp | 0.4.0 | WhatsApp 2.11 and 2.12 |
-| net.ple.youtube-gdata | 0.5.9 | YouTube 4.x–5.x (GData), 5.10–5.18 and 10.x–14.x (InnerTube) |
+| net.ple.youtube-gdata | 0.6.0 | YouTube 4.x–5.x (GData), 5.10–5.18, 10.x–14.x and 15.33–17.39 with Shorts (InnerTube) |
 
 ## Layout
 
