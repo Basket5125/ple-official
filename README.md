@@ -24,17 +24,19 @@ PLE builds trust this key out of the box.
 |---|---|---|
 | net.ple.accuweather | 0.2.6 | AccuWeather app and Samsung weather widget |
 | net.ple.allegro | 0.2.2 | Allegro |
+| net.ple.gecko-webview | 0.2.0 | Web pages inside apps, with GeckoView 162 (Android 4.1–4.4, root) |
 | net.ple.genie-news | 0.1.2 | Google News & Weather |
 | net.ple.google-now | 0.2.0 | Google Now cards in the Google Search app 3.x |
 | net.ple.gmaps | 0.1.5 | Google Maps 7.x (kill switch bypass) |
-| net.ple.instagram | 0.6.0 | Instagram 6.x, 7.5 |
+| net.ple.instagram | 0.6.1 | Instagram 6.x, 7.5 |
 | net.ple.musically | 0.4.0 | musical.ly 1.1.2 (with TikTok videos) |
 | net.ple.pinterest | 0.1.6 | Pinterest |
 | net.ple.samsung-keyboard | 0.1.0 | Languages with autocorrection in the Samsung keyboard of Android 4.x |
 | net.ple.spotify | 0.3.0 | Spotify 1.2.0 (2014), with music from YouTube Music |
-| net.ple.tlsfix | 0.2.1 | Modern HTTPS for old apps |
+| net.ple.tlsfix | 0.3.0, 0.2.1 | Modern HTTPS for old apps |
+| net.ple.touchwiz | 0.1.0 | TouchWiz Debloat: a lighter TouchWiz (Android 4.1–4.4, root) |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
-| net.ple.whatsapp | 0.4.1 | WhatsApp 2.11 and 2.12 |
+| net.ple.whatsapp | 0.5.0 | WhatsApp 2.11 and 2.12 |
 | net.ple.youtube-gdata | 0.6.0 | YouTube 4.x–5.x (GData), 5.10–5.18, 10.x–14.x and 15.33–17.39 with Shorts (InnerTube) |
 
 ## Layout

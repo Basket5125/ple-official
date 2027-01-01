@@ -1,4 +1,4 @@
-# Instagram Revival — `net.ple.instagram` 0.6.0
+# Instagram Revival — `net.ple.instagram` 0.6.1
 
 **Root:** not required (works in no-root VPN mode)
 
@@ -13,14 +13,18 @@ token instead of cookies.
 Albums show their first photo; ads and other new feed units are left out.
 
 ## Signing in
-Instagram refuses password sign-in from old versions. Copy the `sessionid` cookie from a browser where you are
-signed in to instagram.com, paste it into the `session_cookie` setting, then sign in in the old app with your
-user name and **any** password.
+Instagram refuses password sign-in from old versions. With PLE 0.1.7 or later:
+1. Open the tweak in PLE and tap **Sign in to Instagram**. Instagram's own page opens.
+2. Sign in there. The tweak takes the session by itself, and the page closes.
+3. Sign in in the old app with your user name and **any** password.
+
+On Android 4.x the page needs the [Gecko WebView](gecko-webview.md) tweak. Without it, or with an older PLE, copy the
+`sessionid` cookie from a browser where you are signed in to instagram.com into the `session_cookie` setting.
 
 ## Settings
 | Key | Default | Meaning |
 |---|---|---|
-| `session_cookie` | — | Browser `sessionid` cookie (secret) |
+| `session_cookie` | — | Session of your account (secret) |
 | `videos_as_photos` | off | Show videos as photos (for phones that cannot play them) |
 | `suggested_posts` | on | Also show posts Instagram suggests from accounts you do not follow; ads are always left out |
 | `limit_calls` | on | Limit calls to Instagram to protect your account |

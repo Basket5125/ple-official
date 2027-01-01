@@ -6,6 +6,7 @@ One page per tweak: what it revives, what you need, settings, limits.
 |---|---|---|
 | AccuWeather Revival | [accuweather.md](accuweather.md) | no |
 | Allegro Revival | [allegro.md](allegro.md) | no |
+| Gecko WebView | [gecko-webview.md](gecko-webview.md) | yes |
 | Google News & Weather (Genie) Revival | [genie-news.md](genie-news.md) | no |
 | Google Now Revival | [google-now.md](google-now.md) | optional |
 | Google Maps Kill Switch Bypass | [gmaps.md](gmaps.md) | no |
@@ -15,6 +16,7 @@ One page per tweak: what it revives, what you need, settings, limits.
 | Samsung Keyboard: languages | [samsung-keyboard.md](samsung-keyboard.md) | no |
 | Spotify Revival | [spotify.md](spotify.md) | yes |
 | TLSFix | [tlsfix.md](tlsfix.md) | yes |
+| TouchWiz Debloat | [touchwiz.md](touchwiz.md) | yes |
 | TuneIn Radio: HTTPS stations | [tunein.md](tunein.md) | no |
 | WhatsApp Revival (2.11 and 2.12) | [whatsapp.md](whatsapp.md) | yes |
 | YouTube (GData) Revival | [youtube-gdata.md](youtube-gdata.md) | no |

@@ -1,4 +1,4 @@
-# WhatsApp Revival — `net.ple.whatsapp` 0.4.1
+# WhatsApp Revival — `net.ple.whatsapp` 0.5.0
 
 **Root:** **required** (root mode only)
 
@@ -18,6 +18,7 @@ PLE runs its own engine (packed in the tweak) as a **linked device** of your acc
 ## What works
 - Chats, groups, photos, voice notes, videos, history.
 - Stickers, shown as pictures.
+- **Synchronize now** in the settings fetches the latest messages of your 40 newest chats from the main phone again.
 - Mentions, shown as names. To mention someone, type `@` and their contact name or phone number.
 
 In 2.12.146 only:
