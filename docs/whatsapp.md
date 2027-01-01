@@ -1,4 +1,4 @@
-# WhatsApp Revival — `net.ple.whatsapp` 0.5.0
+# WhatsApp Revival — `net.ple.whatsapp` 0.5.1
 
 **Root:** **required** (root mode only)
 

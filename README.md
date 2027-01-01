@@ -36,7 +36,7 @@ PLE builds trust this key out of the box.
 | net.ple.tlsfix | 0.3.0, 0.2.1 | Modern HTTPS for old apps |
 | net.ple.touchwiz | 0.1.0 | TouchWiz Debloat: a lighter TouchWiz (Android 4.1–4.4, root) |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
-| net.ple.whatsapp | 0.5.0 | WhatsApp 2.11 and 2.12 |
+| net.ple.whatsapp | 0.5.1 | WhatsApp 2.11 and 2.12 |
 | net.ple.youtube-gdata | 0.6.0 | YouTube 4.x–5.x (GData), 5.10–5.18, 10.x–14.x and 15.33–17.39 with Shorts (InnerTube) |
 
 ## Layout
