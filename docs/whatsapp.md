@@ -1,4 +1,4 @@
-# WhatsApp Revival — `net.ple.whatsapp` 0.4.0
+# WhatsApp Revival — `net.ple.whatsapp` 0.4.1
 
 **Root:** **required** (root mode only)
 
@@ -22,9 +22,10 @@ PLE runs its own engine (packed in the tweak) as a **linked device** of your acc
 
 In 2.12.146 only:
 - One to one voice and **video calls**.
-- **Blue ticks**, in both directions. Your WhatsApp privacy setting for read receipts applies.
+- **Blue ticks**, in both directions. In a group they turn blue when everyone has read the message. Your WhatsApp privacy setting for read receipts applies.
 - **Last seen** and online, for people who share it.
 - **Message info**: when a message was delivered and read, and by whom.
+- **Typing…** in both directions.
 - Call log, with incoming calls that were missed or answered on another device.
 
 ## Updating from 0.2.1

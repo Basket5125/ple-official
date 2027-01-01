@@ -12,6 +12,7 @@ One page per tweak: what it revives, what you need, settings, limits.
 | Instagram Revival | [instagram.md](instagram.md) | no |
 | musical.ly Revival | [musically.md](musically.md) | no |
 | Pinterest Revival | [pinterest.md](pinterest.md) | no |
+| Samsung Keyboard: languages | [samsung-keyboard.md](samsung-keyboard.md) | no |
 | Spotify Revival | [spotify.md](spotify.md) | yes |
 | TLSFix | [tlsfix.md](tlsfix.md) | yes |
 | TuneIn Radio: HTTPS stations | [tunein.md](tunein.md) | no |
