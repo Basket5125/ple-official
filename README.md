@@ -39,7 +39,7 @@ PLE builds trust this key out of the box.
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
 | net.ple.vine | 0.2.0 | Vine 2.0.2 with the real Vines, saved by diVine, and YouTube Shorts if you want them (root) |
 | net.ple.whatsapp | 0.5.2 | WhatsApp 2.11 and 2.12 |
-| net.ple.youtube-fix | 0.1.0 | YouTube 5.18.5 with a backend inside the app: no proxy, up to 1080p60, Auto quality (root, Android 4.1–4.4) |
+| net.ple.youtube-fix | 0.1.1 | YouTube 5.18.5 with a backend inside the app: no proxy, up to 1080p60, Auto quality (root, Android 4.1–4.4) |
 | net.ple.youtube-gdata | 0.6.1 | YouTube 4.x–5.x (GData), 5.10–5.18, 10.x–14.x and 15.33–17.39 with Shorts (InnerTube) |
 
 ## Layout

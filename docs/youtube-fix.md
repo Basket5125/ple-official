@@ -1,4 +1,4 @@
-# YouTubeFix (Root) — `net.ple.youtube-fix` 0.1.0
+# YouTubeFix (Root) — `net.ple.youtube-fix` 0.1.1
 
 **Root:** required. **Android:** 4.1 to 4.4. **App:** YouTube 5.18.5 (`com.google.android.youtube`, from Google, not
 re-signed).
@@ -6,11 +6,12 @@ re-signed).
 Gives the YouTube app a new backend that runs **inside the app**. The app talks to YouTube's servers itself and nothing
 goes through PLE. Its own player opens the streams, so you get:
 
-- 144p to 1080p, 60 frames per second where the video has them, and **Auto**, which follows your connection
+- 144p to 1080p, 60 frames per second where the video has them (1080p plays at about 30 on phones whose video chip cannot
+  do more, such as the Galaxy S4), and **Auto**, which follows your connection
 - a start without waiting, and moving anywhere at once, even in videos that last for hours
 - live streams, search, home, channels, comments and captions
 - **signing in** with the Google account of your phone: recommendations, subscriptions, history, Watch later, liked
-  videos and your playlists
+  videos and your playlists, and writing comments and replies
 - the number of likes, and dislikes from [Return YouTube Dislike](https://returnyoutubedislike.com)
 
 ## YouTubeFix or YouTube (GData) Revival?
@@ -38,5 +39,5 @@ A few hundred bytes in the copy of the app's code that Android made when the app
 
 ## Not there yet
 
-Other versions of the app, writing comments, and adding what you watch to your history. Liking, subscribing and saving to
-playlists go to your account too, but are not tested yet.
+Other versions of the app, deleting your comments, and adding what you watch to your history. Liking, subscribing, saving
+to playlists and comments go to your account, but sending them is not tested yet.

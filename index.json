@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "name": "PLE Official",
   "description": "Official PROJECT:Legacy tweaks: revivals of old Android apps.",
-  "generated": "2027-01-02T13:13:59Z",
+  "generated": "2027-01-02T13:42:14Z",
   "packages": [
     {
       "manifest": {"formatVersion":1,"id":"net.ple.accuweather","name":"AccuWeather Revival (app + Samsung weather widget)","version":"0.2.6","author":{"name":"PLE"},"description":"Brings the old AccuWeather app (3.0.x) and the Samsung TouchWiz AccuWeather weather widget (WeatherWidgetDaemon) back with free Open-Meteo data: current conditions, hourly and 15-day forecast, and city search. The app's retired weather-data.asp feed and its Locations API are answered by PLE; the place name for the phone's position comes from BigDataCloud's free reverse geocoding. The retired video (Brightcove) and news feeds are answered empty, so their failure no longer stops the weather update. The radar map is rebuilt from free sources: a CARTO base map with RainViewer radar frames (no satellite layer).","sdkVersion":1,"android":{"minSdk":9},"targets":[{"package":"com.accuweather.android"},{"package":"com.sec.android.daemonapp"},{"package":"com.sec.android.widgetapp.ap.hero.accuweather"}],"intercept":[{"host":"accuwxandroidv3.accu-weather.com","schemes":["http"],"paths":["/widget/accuwxandroidv3/weather-data.asp"],"mode":"handle"},{"host":"api.accuweather.com","schemes":["http"],"paths":["/locations/v1/"],"mode":"handle"},{"host":"api.brightcove.com","schemes":["http"],"paths":["/services/library"],"mode":"handle"},{"host":"rss.accuweather.com","schemes":["http"],"paths":["/adc2010/rss/news/newsstory.xml"],"mode":"handle"},{"host":"vortex.accuweather.com","schemes":["http"],"paths":["/widget/googlemaps/androidv3/maps_v3.asp","/tiles/client/","/ple/"],"mode":"handle"},{"host":"samsungmobile.accu-weather.com","schemes":["http"],"paths":["/widget/samsungmobile/"],"mode":"handle"},{"host":"samsungmobile.zebramokurdi.cfd","schemes":["http","https"],"paths":["/widget/samsungmobile/"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.accuweather.AccuWeatherTweak","requires":["ca_trust"]},
@@ -234,6 +234,14 @@
       "size": 751783,
       "sha256": "18d2892d16eb42e6b9036c003a6224f505359a4dc719115ad942abba82ca3a37",
       "icon": "icons/net.ple.youtube-fix-0.1.0.png",
+      "iconSha256": "b8ab5e78e1a00b81028d5060bc82d14054ab9afc6952238664ac6e4f3322c6c3"
+    },
+    {
+      "manifest": {"formatVersion":1,"id":"net.ple.youtube-fix","name":"YouTubeFix (Root)","version":"0.1.1","author":{"name":"PLE"},"description":"Only for rooted phones with Android 4.1 to 4.4. Gives the YouTube app 5.18.5 a new backend that runs inside the app: it talks to YouTube's servers itself and its own player opens the streams, up to 1080p60, with nothing going through PLE. The APK is not changed, and turning the tweak off brings the app back as it was. For more app versions, signing in, more settings and phones without root use YouTube (GData) Revival instead.","sdkVersion":1,"android":{"minSdk":16,"maxSdk":19},"intercept":[{"host":"youtube-fix.ple.test","schemes":["http"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.ytfix.YouTubeFixTweak","requires":["root"],"settings":[{"key":"ryd_enabled","type":"bool","label":"Show dislikes","default":true,"description":"From Return YouTube Dislike, next to the number of likes. Start YouTube again after a change."}],"features":[{"id":"app","label":"Change the YouTube app","description":"Writes a few hundred bytes into the copy of the app's code that Android made (/data/dalvik-cache) and puts the new backend into /data/local/ple. Everything is put back when the tweak is turned off.","requires":["root"],"withoutNote":"Without root the app cannot be changed."}]},
+      "url": "packages/net.ple.youtube-fix-0.1.1.ple",
+      "size": 755359,
+      "sha256": "528367c0da0f97b88e3febd2d626ee004e9e911e03656e3e0d0fea85865c3447",
+      "icon": "icons/net.ple.youtube-fix-0.1.1.png",
       "iconSha256": "b8ab5e78e1a00b81028d5060bc82d14054ab9afc6952238664ac6e4f3322c6c3"
     },
     {
