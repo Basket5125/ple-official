@@ -1,4 +1,4 @@
-# YouTubeFix (Root) — `net.ple.youtube-fix` 0.2.0
+# YouTubeFix (Root) — `net.ple.youtube-fix` 0.2.1
 
 **Root:** required. **Android:** 4.1 to 4.4 (tested on 4.4). **App:** one of the YouTube versions below (`com.google.android.youtube`,
 from Google, not re-signed).
@@ -20,8 +20,8 @@ Only these builds. Others are left alone.
 
 | YouTube (build) | APKMirror |
 | --- | --- |
-| 2.4.4 (2404) | [download](https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=youtube+2.4.4) |
-| 3.3.0 (3300) | [download](https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=youtube+3.3.0) |
+| 2.4.4 (2404) | [search](https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=youtube+2.4.4) |
+| 3.3.0 (3300) | [search](https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=youtube+3.3.0) |
 | 4.1.23 (4123) | [download](https://www.apkmirror.com/apk/google-inc/youtube/youtube-4-1-23-release/) |
 | 4.3.9 (4309) | [download](https://www.apkmirror.com/apk/google-inc/youtube/youtube-4-3-9-release/) |
 | 5.1.10 (5110) | [download](https://www.apkmirror.com/apk/google-inc/youtube/youtube-5-1-10-3-release/) |
