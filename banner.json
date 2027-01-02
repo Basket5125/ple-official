@@ -1,0 +1,12 @@
+{
+  "banners": [
+    {
+      "title": "Download the recommended browser for legacy Android",
+      "text": "Gecko Browser: a current Firefox engine on Android 4.0 and newer, with ad blocking. Tap this banner to install it.",
+      "icon": "banner/gecko-browser.png",
+      "iconSha256": "6323440420e0a3a5a76a782bf623b9587a4d43a6c40316b94864fa451ac96f52",
+      "when": { "notInstalled": "com.example.geckobrowser", "minSdk": 14 },
+      "action": { "type": "geckoBrowser" }
+    }
+  ]
+}
