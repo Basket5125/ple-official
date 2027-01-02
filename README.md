@@ -32,7 +32,7 @@ PLE builds trust this key out of the box.
 | net.ple.musically | 0.4.0 | musical.ly 1.1.2 (with TikTok videos) |
 | net.ple.pinterest | 0.1.6 | Pinterest |
 | net.ple.samsung-keyboard | 0.1.0 | Languages with autocorrection in the Samsung keyboard of Android 4.x |
-| net.ple.spotify | 0.3.0 | Spotify 1.2.0 (2014), with music from YouTube Music |
+| net.ple.spotify | 0.3.1 | Spotify 1.2.0 (2014), with music from YouTube Music |
 | net.ple.tlsfix | 0.3.0, 0.2.1 | Modern HTTPS for old apps |
 | net.ple.touchwiz | 0.1.0 | TouchWiz Debloat: a lighter TouchWiz (Android 4.1–4.4, root) |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |

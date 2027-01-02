@@ -1,4 +1,4 @@
-# Spotify Revival — `net.ple.spotify` 0.3.0
+# Spotify Revival — `net.ple.spotify` 0.3.1
 
 **Root:** **required** (root mode only)
 
@@ -30,7 +30,7 @@ phone into the installed copy of the app. Turning the tweak off puts Spotify's k
 - Songs are found by name on YouTube Music, so you may get another version of a song.
 - Play counts and artist biographies are missing.
 - If you reinstall Spotify, turn the tweak off and on again.
-- If music stops loading for a while, YouTube is limiting your address. The tweak waits; try again later.
+- If music stops loading for a while, YouTube is limiting your address. PLE shows a notification about it, and the tweak waits between 1 and 30 minutes before it asks again. Downloads that stopped meanwhile go on after you close and open Spotify.
 
 The converter packed in the tweak is FFmpeg (LGPL) with libvorbis:
 [build script](https://github.com/Basket5125/ProjectLegacy/tree/main/tweaks/spotify/native).
