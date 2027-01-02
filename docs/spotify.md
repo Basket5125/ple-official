@@ -1,4 +1,4 @@
-# Spotify Revival — `net.ple.spotify` 0.5.0
+# Spotify Revival — `net.ple.spotify` 0.5.1
 
 **Root:** **required** (root mode only)
 
