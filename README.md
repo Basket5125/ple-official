@@ -24,7 +24,7 @@ PLE builds trust this key out of the box.
 |---|---|---|
 | net.ple.accuweather | 0.2.6 | AccuWeather app and Samsung weather widget |
 | net.ple.allegro | 0.2.2 | Allegro |
-| net.ple.gecko-webview | 0.2.0 | Web pages inside apps, with GeckoView 162 (Android 4.1–4.4, root) |
+| net.ple.gecko-webview | 0.2.1 | Web pages inside apps, with GeckoView 162 (Android 4.1–4.4, root) |
 | net.ple.genie-news | 0.1.2 | Google News & Weather |
 | net.ple.google-now | 0.2.0 | Google Now cards in the Google Search app 3.x |
 | net.ple.gmaps | 0.1.5 | Google Maps 7.x (kill switch bypass) |
@@ -36,6 +36,7 @@ PLE builds trust this key out of the box.
 | net.ple.tlsfix | 0.3.0, 0.2.1 | Modern HTTPS for old apps |
 | net.ple.touchwiz | 0.1.0 | TouchWiz Debloat: a lighter TouchWiz (Android 4.1–4.4, root) |
 | net.ple.tunein | 0.1.1 | TuneIn Radio 11.x (HTTPS stations, logos) |
+| net.ple.vine | 0.1.0 | Vine 2.0.2 with the real Vines, saved by diVine (root) |
 | net.ple.whatsapp | 0.5.1 | WhatsApp 2.11 and 2.12 |
 | net.ple.youtube-gdata | 0.6.0 | YouTube 4.x–5.x (GData), 5.10–5.18, 10.x–14.x and 15.33–17.39 with Shorts (InnerTube) |
 

@@ -1,4 +1,4 @@
-# Gecko WebView — `net.ple.gecko-webview` 0.2.0
+# Gecko WebView — `net.ple.gecko-webview` 0.2.1
 
 **Root:** **required** · Android 4.1 to 4.4 · about 250 MB of storage · 1 GB of memory or more
 
@@ -14,7 +14,7 @@ puts GeckoView 162, the engine of Firefox, in its place. Sign-in pages, help pag
 | Key | Default | Meaning |
 |---|---|---|
 | `mode` | All apps | Or only the listed apps |
-| `apps` | empty | Package names. With "All apps" these keep the old WebView |
+| `apps` | empty | Package names. With "All apps" these keep the old WebView. Vine, AccuWeather and Roblox always do, because PLE makes their pages |
 | `gpu` | off | Smoother scrolling. On some phones, such as the Galaxy S4, icons can be drawn wrong |
 
 ## Good to know
