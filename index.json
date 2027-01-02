@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "name": "PLE Official",
   "description": "Official PROJECT:Legacy tweaks: revivals of old Android apps.",
-  "generated": "2027-01-02T01:38:54Z",
+  "generated": "2027-01-02T07:38:22Z",
   "packages": [
     {
       "manifest": {"formatVersion":1,"id":"net.ple.accuweather","name":"AccuWeather Revival (app + Samsung weather widget)","version":"0.2.6","author":{"name":"PLE"},"description":"Brings the old AccuWeather app (3.0.x) and the Samsung TouchWiz AccuWeather weather widget (WeatherWidgetDaemon) back with free Open-Meteo data: current conditions, hourly and 15-day forecast, and city search. The app's retired weather-data.asp feed and its Locations API are answered by PLE; the place name for the phone's position comes from BigDataCloud's free reverse geocoding. The retired video (Brightcove) and news feeds are answered empty, so their failure no longer stops the weather update. The radar map is rebuilt from free sources: a CARTO base map with RainViewer radar frames (no satellite layer).","sdkVersion":1,"android":{"minSdk":9},"targets":[{"package":"com.accuweather.android"},{"package":"com.sec.android.daemonapp"},{"package":"com.sec.android.widgetapp.ap.hero.accuweather"}],"intercept":[{"host":"accuwxandroidv3.accu-weather.com","schemes":["http"],"paths":["/widget/accuwxandroidv3/weather-data.asp"],"mode":"handle"},{"host":"api.accuweather.com","schemes":["http"],"paths":["/locations/v1/"],"mode":"handle"},{"host":"api.brightcove.com","schemes":["http"],"paths":["/services/library"],"mode":"handle"},{"host":"rss.accuweather.com","schemes":["http"],"paths":["/adc2010/rss/news/newsstory.xml"],"mode":"handle"},{"host":"vortex.accuweather.com","schemes":["http"],"paths":["/widget/googlemaps/androidv3/maps_v3.asp","/tiles/client/","/ple/"],"mode":"handle"},{"host":"samsungmobile.accu-weather.com","schemes":["http"],"paths":["/widget/samsungmobile/"],"mode":"handle"},{"host":"samsungmobile.zebramokurdi.cfd","schemes":["http","https"],"paths":["/widget/samsungmobile/"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.accuweather.AccuWeatherTweak","requires":["ca_trust"]},
@@ -107,6 +107,14 @@
       "iconSha256": "54386d6ac9cd91d0952f2bba82182ca8d5242fc72870d5aff33fd3ea51e7f63b"
     },
     {
+      "manifest": {"formatVersion":1,"id":"net.ple.spotify","name":"Spotify Revival","version":"0.3.2","author":{"name":"PLE"},"description":"Brings Spotify 1.2.0.534 (August 2014) back to life with the music of YouTube Music. PLE plays Spotify's server on the phone, so any user name and password signs you in. Search, artists, albums, radio, What's New, playlists, saved music and playback work. Root mode only.","sdkVersion":1,"android":{"minSdk":14,"maxSdk":19},"targets":[{"package":"com.spotify.music","versionCodes":{"min":1312323,"max":1312323}}],"intercept":[{"host":"mobile-ap.spotify.com","schemes":["https"],"ports":[443],"mode":"handle"},{"host":"apresolve.spotify.com","schemes":["http"],"ports":[80],"mode":"handle"},{"host":"o.scdn.co","schemes":["http"],"ports":[80],"mode":"handle"},{"host":"api.tunigo.com","schemes":["https"],"ports":[443],"mode":"handle"},{"host":"d3rt1990lpmkn.cloudfront.net","schemes":["https"],"ports":[443],"mode":"handle"}],"entryPoint":"net.ple.tweaks.spotify.SpotifyTweak","requires":["root","iptables_redirect"],"settings":[{"key":"cacheMb","type":"int","label":"Music kept on the phone (MB)","min":100,"max":2000,"default":300,"description":"Songs you play are converted once and kept until this much space is used."}],"features":[{"id":"server-key","label":"Let Spotify trust this phone","description":"With root, PLE replaces Spotify's public key in the installed app's library with one made on this phone, so the app accepts PLE as its server. Turning the tweak off puts Spotify's key back.","requires":["root"],"withoutNote":"Without root, Spotify cannot sign in."}]},
+      "url": "packages/net.ple.spotify-0.3.2.ple",
+      "size": 1089421,
+      "sha256": "029d5a3743b3a121c6c644dcab145fb1e4e97c9a29e1da638770ca0edb2e66a4",
+      "icon": "icons/net.ple.spotify-0.3.2.png",
+      "iconSha256": "54386d6ac9cd91d0952f2bba82182ca8d5242fc72870d5aff33fd3ea51e7f63b"
+    },
+    {
       "manifest": {"formatVersion":1,"id":"net.ple.tlsfix","name":"TLSFix: modern HTTPS for selected apps","version":"0.2.1","author":{"name":"PLE"},"description":"TLS upgrade for the apps you select (ADR-0016). Their HTTPS connections go through PLE, which opens a fresh TLS 1.2/1.3 connection to the real server and verifies its certificate strictly against an up-to-date set of root certificates. Sites that refuse the phone's old TLS 1.0, and certificates from newer root CAs, work again. A server with a bad certificate is never let through. Root mode only. Only the selected apps are touched; don't select apps with their own certificate list or pinning (e.g. Firefox, some banking apps), they fail through PLE. Select 'Media server' for streamed video and audio of old apps.","sdkVersion":1,"android":{"minSdk":9},"intercept":[],"entryPoint":"net.ple.tweaks.tlsfix.TlsFixTweak","requires":["ca_trust","intercept_all_tls"],"settings":[{"key":"includedApps","type":"string","label":"Apps that use TLSFix","maxLength":4096,"default":"","description":"Only the selected apps get TLSFix; nothing is touched until you select some. PLE itself never goes through it."}]},
       "url": "packages/net.ple.tlsfix-0.2.1.ple",
       "size": 2691,
@@ -144,6 +152,14 @@
       "size": 28159,
       "sha256": "28cfa20c5b1631d98e662f858e48a53d41587181ff3990ba08531c436fd57b36",
       "icon": "icons/net.ple.vine-0.1.0.png",
+      "iconSha256": "562b4909add99ecccee67bf4ffbda3f109deeedbcafba032b3d1912a46328484"
+    },
+    {
+      "manifest": {"formatVersion":1,"id":"net.ple.vine","name":"Vine Revival","version":"0.2.0","author":{"name":"PLE"},"description":"Brings the old Vine app (2.0.2, 2014) back with the real Vines. Vine closed in 2017; the videos that were saved from it come from diVine (divine.video), with their authors, descriptions and likes. Home, Explore, channels, tags, profiles, search and comments work. YouTube Shorts can be the source too (see the settings). Any e-mail address and password sign you in. Likes, revines and the people you follow are kept on the phone. Root only.","sdkVersion":1,"android":{"minSdk":14,"maxSdk":19},"targets":[{"package":"co.vine.android"}],"intercept":[{"host":"api.vineapp.com","schemes":["http","https"],"paths":["/"],"mode":"handle"},{"host":"vine.co","schemes":["https"],"paths":["/explore/"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.vine.VineTweak","requires":["root","ca_trust"],"features":[{"id":"certificates","label":"Let Vine talk to PLE","description":"With root, PLE switches off the app's own certificate check (two bytes in the copy of its code that Android keeps). The app itself is not changed, and turning the tweak off puts the check back.","requires":["root"],"withoutNote":"Without root, Vine does not accept PLE as its server."}],"settings":[{"key":"source","type":"enum","label":"Videos from","values":["vine","shorts","both"],"default":"vine","description":"vine = the saved Vines. shorts = YouTube Shorts of up to 90 seconds. both = one of each in turn. Pull the list down in Vine after changing it."}]},
+      "url": "packages/net.ple.vine-0.2.0.ple",
+      "size": 47609,
+      "sha256": "a1fdabb874dc8e1b940a55069b5c3b09fc6dc7b6b40cab4a55a2eef9c2c2a6f1",
+      "icon": "icons/net.ple.vine-0.2.0.png",
       "iconSha256": "562b4909add99ecccee67bf4ffbda3f109deeedbcafba032b3d1912a46328484"
     },
     {

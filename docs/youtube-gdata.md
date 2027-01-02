@@ -16,8 +16,8 @@ Revives old **YouTube** apps with data from today's YouTube:
   player, community posts, Shorts on channels, dislike counts and a Download button.
 
 ## Thanks
-Huge thanks to [u/PwnedByTelamonXD](https://www.reddit.com/user/PwnedByTelamonXD) for working out the Shorts support.
-The 15.33–17.39 part was added by Bloxxer and is based on
+Huge thanks to Bloxxer ([u/PwnedByTelamonXD](https://www.reddit.com/user/PwnedByTelamonXD) on Reddit) for working out
+the Shorts support and adding the whole 15.33–17.39 part. It is based on
 [youtubelocalproxy-v15](https://github.com/userunknown358/youtubelocalproxy-v15) (MIT).
 
 ## Playback

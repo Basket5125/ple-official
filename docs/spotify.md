@@ -1,4 +1,4 @@
-# Spotify Revival — `net.ple.spotify` 0.3.1
+# Spotify Revival — `net.ple.spotify` 0.3.2
 
 **Root:** **required** (root mode only)
 
@@ -15,7 +15,9 @@ phone into the installed copy of the app. Turning the tweak off puts Spotify's k
 
 ## What works
 - Search, artists, albums, covers.
-- Playback, seeking, next and previous, a queue of similar songs.
+- Playback, seeking, next and previous.
+- After a song from the search, YouTube Music's own queue for that song plays (about 50 songs), not the rest of the
+  search results.
 - Radio and What's New.
 - Your Music and playlists. They are kept on the phone and are the same for every user name.
 - Downloads for listening offline. On mobile data, also turn on "Download over 2G/3G" in Spotify's settings.
