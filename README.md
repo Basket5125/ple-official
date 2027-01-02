@@ -31,6 +31,7 @@ PLE builds trust this key out of the box.
 | net.ple.instagram | 0.6.1 | Instagram 6.x, 7.5 |
 | net.ple.musically | 0.4.0 | musical.ly 1.1.2 (with TikTok videos) |
 | net.ple.pinterest | 0.1.6 | Pinterest |
+| net.ple.play-music | 0.3.0 | Google Play Music 5.x with an active subscription and music from YouTube Music |
 | net.ple.samsung-keyboard | 0.1.0 | Languages with autocorrection in the Samsung keyboard of Android 4.x |
 | net.ple.spotify | 0.5.2 | Spotify 1.2.0 (2014) and 3.2.0 (2015), with music from YouTube Music and, if you like, your own Spotify playlists |
 | net.ple.tlsfix | 0.3.0, 0.2.1 | Modern HTTPS for old apps |
