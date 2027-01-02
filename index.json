@@ -2,7 +2,7 @@
   "formatVersion": 1,
   "name": "PLE Official",
   "description": "Official PROJECT:Legacy tweaks: revivals of old Android apps.",
-  "generated": "2027-01-02T07:38:22Z",
+  "generated": "2027-01-02T08:25:44Z",
   "packages": [
     {
       "manifest": {"formatVersion":1,"id":"net.ple.accuweather","name":"AccuWeather Revival (app + Samsung weather widget)","version":"0.2.6","author":{"name":"PLE"},"description":"Brings the old AccuWeather app (3.0.x) and the Samsung TouchWiz AccuWeather weather widget (WeatherWidgetDaemon) back with free Open-Meteo data: current conditions, hourly and 15-day forecast, and city search. The app's retired weather-data.asp feed and its Locations API are answered by PLE; the place name for the phone's position comes from BigDataCloud's free reverse geocoding. The retired video (Brightcove) and news feeds are answered empty, so their failure no longer stops the weather update. The radar map is rebuilt from free sources: a CARTO base map with RainViewer radar frames (no satellite layer).","sdkVersion":1,"android":{"minSdk":9},"targets":[{"package":"com.accuweather.android"},{"package":"com.sec.android.daemonapp"},{"package":"com.sec.android.widgetapp.ap.hero.accuweather"}],"intercept":[{"host":"accuwxandroidv3.accu-weather.com","schemes":["http"],"paths":["/widget/accuwxandroidv3/weather-data.asp"],"mode":"handle"},{"host":"api.accuweather.com","schemes":["http"],"paths":["/locations/v1/"],"mode":"handle"},{"host":"api.brightcove.com","schemes":["http"],"paths":["/services/library"],"mode":"handle"},{"host":"rss.accuweather.com","schemes":["http"],"paths":["/adc2010/rss/news/newsstory.xml"],"mode":"handle"},{"host":"vortex.accuweather.com","schemes":["http"],"paths":["/widget/googlemaps/androidv3/maps_v3.asp","/tiles/client/","/ple/"],"mode":"handle"},{"host":"samsungmobile.accu-weather.com","schemes":["http"],"paths":["/widget/samsungmobile/"],"mode":"handle"},{"host":"samsungmobile.zebramokurdi.cfd","schemes":["http","https"],"paths":["/widget/samsungmobile/"],"mode":"handle"}],"entryPoint":"net.ple.tweaks.accuweather.AccuWeatherTweak","requires":["ca_trust"]},
@@ -112,6 +112,14 @@
       "size": 1089421,
       "sha256": "029d5a3743b3a121c6c644dcab145fb1e4e97c9a29e1da638770ca0edb2e66a4",
       "icon": "icons/net.ple.spotify-0.3.2.png",
+      "iconSha256": "54386d6ac9cd91d0952f2bba82182ca8d5242fc72870d5aff33fd3ea51e7f63b"
+    },
+    {
+      "manifest": {"formatVersion":1,"id":"net.ple.spotify","name":"Spotify Revival","version":"0.4.0","author":{"name":"PLE"},"description":"Brings Spotify 1.2.0.534 (2014) and 3.2.0.1197 (2015) back to life with the music of YouTube Music. PLE plays Spotify's server on the phone, so any user name and password signs you in. Search, artists, albums, radio, charts, Running, playlists, saved music and playback work. Root mode only.","sdkVersion":1,"android":{"minSdk":14,"maxSdk":19},"targets":[{"package":"com.spotify.music","versionCodes":{"min":1312323,"max":6562192}}],"intercept":[{"host":"mobile-ap.spotify.com","schemes":["https"],"ports":[443],"mode":"handle"},{"host":"apresolve.spotify.com","schemes":["http"],"ports":[80],"mode":"handle"},{"host":"o.scdn.co","schemes":["http"],"ports":[80],"mode":"handle"},{"host":"api.tunigo.com","schemes":["https"],"ports":[443],"mode":"handle"},{"host":"d3rt1990lpmkn.cloudfront.net","schemes":["https"],"ports":[443],"mode":"handle"}],"entryPoint":"net.ple.tweaks.spotify.SpotifyTweak","requires":["root","iptables_redirect"],"settings":[{"key":"cacheMb","type":"int","label":"Music kept on the phone (MB)","min":100,"max":2000,"default":300,"description":"Songs you play are converted once and kept until this much space is used."}],"features":[{"id":"server-key","label":"Let Spotify trust this phone","description":"With root, PLE replaces Spotify's public key in the installed app's library with one made on this phone, so the app accepts PLE as its server. Turning the tweak off puts Spotify's key back.","requires":["root"],"withoutNote":"Without root, Spotify cannot sign in."}]},
+      "url": "packages/net.ple.spotify-0.4.0.ple",
+      "size": 1097683,
+      "sha256": "0395e2575e70546a046896b37c247cd8999251bf4a3624026c665f07ea384268",
+      "icon": "icons/net.ple.spotify-0.4.0.png",
       "iconSha256": "54386d6ac9cd91d0952f2bba82182ca8d5242fc72870d5aff33fd3ea51e7f63b"
     },
     {
